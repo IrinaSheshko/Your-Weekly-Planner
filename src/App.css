@@ -1,0 +1,487 @@
+*, *:before, *:after {
+    box-sizing: border-box;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+  background: url(food.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  font-family: "Montserrat", sans-serif;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+}
+.App {
+    display: flex;
+    flex-direction: row; 
+    align-items: flex-start;
+    min-height: 100vh;
+    gap: 20px;
+    padding: 10px;
+    width: 100%;
+}
+h1{
+  font-size: 1.5rem;
+  font-family: "Montserrat", sans-serif;
+  background-color: rgb(151, 190, 182);
+  border-radius: 20px;
+  padding: 15px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.myInput, textarea {
+    width: 100%; 
+    max-width: 600px; 
+    margin: 15px auto;
+    display: block;
+    padding: 12px;
+    border-radius: 15px;
+    border: 1px solid #add;
+    font-family: inherit;
+}
+textarea {
+    height: 150px;
+    resize: vertical; 
+}
+.plan {
+    color: rgb(142, 150, 150);
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    margin: 10px 0; 
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 1px solid transparent; 
+}
+.button-add {
+  width: 100%;
+  max-width: 200px;
+  cursor: pointer;
+  transition: transform 0.2s;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  background-color: rgb(180, 164, 187);
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+.button-delete {
+  font-family: "Montserrat", sans-serif;
+  border: 0;
+  background: none;
+  color: rgb(141, 118, 155);
+}
+.whole-plan{
+    width: 40%;
+    min-width: 350px;
+    height: 100vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 20px;
+}
+.myInput {
+    width: 70%;
+    height: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    display: block;
+    margin-top: 30px;
+}
+.textarea{
+    display: block;
+    border: 1px solid #add;
+    margin-top: 30px;
+    width: 70%;
+    height: 200px;
+    border-radius: 20px;
+    font-family: "Montserrat", sans-serif;
+}
+.selected {
+  background-color: rgb(207, 161, 147);
+}
+.default {
+  background-color: rgb(204, 219, 188);
+}
+.plan{
+  color: rgb(142, 150, 150);
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  margin-top: 50px;
+}
+.meal-item {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    background-color: rgba(204, 219, 188, 0.9); 
+    margin: 10px auto;
+    padding: 15px 20px;
+    border-radius: 10px;
+    width: 100%; 
+    max-width: 500px; 
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1); 
+  }
+.meal-info {
+    flex-grow: 1; 
+    text-align: left;
+}
+.title {
+    font-weight: bold;
+    margin: 0;
+}
+.subtitle {
+    font-size: 0.8rem;
+    color: #666;
+    margin: 0;
+}
+.button-delete {
+    background: none;
+    border: none;
+    color: #653e6e;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 5px 10px;
+    margin-left: 15px;
+}
+.button-delete:hover {
+    text-decoration: underline;
+}
+.placeholder {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    flex-grow: 1;            
+    height: 100vh;           
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;      
+    color: #555;         
+    font-style: italic;
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.2); 
+    width: 100%;
+    height: 100%;
+}
+
+
+@media (max-width: 769px) {
+    html, body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        overflow: auto;
+        height: 100%;
+    }
+    .App {
+        display: flex;
+        flex-direction: row;
+        width: 95%;
+        max-width: 1100px; 
+        height: 85vh; 
+        background-color: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(10px);
+        border-radius: 30px;
+        box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+        overflow: hidden;
+    }  
+    .whole-plan {
+        width: 400px; 
+        border-right: 1px solid rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+        padding: 30px;
+    }
+    .list-header {
+        flex: 0 0 auto; 
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .list-container {
+        flex: 1 1 auto; 
+        overflow-y: auto; 
+        padding-bottom: 10px;
+    }  
+    .myInput {
+        width: 100%;
+        font-size: 16px; 
+        margin-top: 10px;
+    }
+    textarea {
+        width: 100%;
+        height: 150px; 
+        font-size: 16px;
+    }
+  .ingredients-container, .placeholder {
+        flex-grow: 3; /* Занимает всё место справа */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 40px;
+        text-align: center;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .App {
+        display: flex;
+        flex-direction: column;
+        width: 100vw;
+        height: 100vh;
+        position: fixed; 
+        top: 0;
+        left: 0;
+        background-color: rgba(255, 255, 255, 0.1); 
+        backdrop-filter: blur(5px); 
+        
+        border-radius: 30px; 
+        box-shadow: 0 20px 50px rgba(0,0,0,0.2); 
+        overflow: auto;      
+    }
+    .whole-plan {
+        flex: 0 0 45%; 
+        background-color: rgba(255, 255, 255, 0.85);
+        display: flex;
+        flex-direction: column;
+        padding: 15px;
+        border-bottom: 2px solid #ddd;
+    }
+    .list-container {
+        overflow-y: auto;
+        flex-grow: 1;
+        margin-top: 10px;
+    }
+    .ingredients-container, .placeholder {
+        flex: 0 0 55%; /* Ровно 55% высоты */
+        background-color: rgba(224, 220, 220, 0.1);
+        backdrop-filter: blur(5px); 
+        -webkit-backdrop-filter: blur(5px);
+        padding: 20px;
+        overflow-y: auto;
+        border-top: 1px solid rgba(0, 0, 0, 0.1);
+    }
+    .meal-item {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 10px 0 !important;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+    }
+    h1 {
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+    }
+}
+
+.meal-item {
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.selected { background-color: rgb(207, 161, 147); }
+.default { background-color: rgb(204, 219, 188); }
+.button-delete {
+    background: none;
+    border: none;
+    color: #8d769b;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  body {
+        background: url(food.jpg);
+        background-size: cover;
+        display: flex;
+        justify-content: center; 
+        align-items: center;    
+        min-height: 100vh;
+        margin: 0;
+    }  
+  .App {
+        display: flex;
+        flex-direction: row;
+        width: 95%;           
+        max-width: 1100px;   
+        height: 85vh;       
+        background-color: rgba(255, 255, 255, 0.1); 
+        backdrop-filter: blur(5px);         
+        border-radius: 30px;  
+        box-shadow: 0 20px 50px rgba(0,0,0,0.2); 
+        overflow: auto;    
+    }
+   .whole-plan {
+        width: 40%;
+        border-right: 1px solid rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+    }
+    .ingredients-container, .placeholder {
+        width: 60%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 40px;
+    }
+    .meal-item {
+        padding: 20px;
+        margin-bottom: 15px;
+    }
+    h1 {
+        font-size: 1.8rem;
+    }
+    .myInput, textarea {
+        font-size: 18px; 
+        padding: 15px;
+    }
+}
+
+
+
+@media (width: 375px) and (height: 667px) {
+    .App {
+        position: fixed;
+        width: 375px;
+        height: 667px;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        width: 100vw;
+        padding-right: 15px; 
+        padding-left: 15px;  
+        box-sizing: border-box;
+    }
+   .whole-plan {
+        height: 280px; 
+        flex: none;
+        padding: 10px 15px;
+        background-color: rgba(255, 255, 255, 0.7);
+        display: flex;
+        flex-direction: column;
+    }
+    .list-header h1 {
+        font-size: 1.2rem;
+        margin: 5px 0;
+        letter-spacing: -0.5px;
+    }
+    .button-add {
+        margin: 5px 0 10px 0;
+        padding: 8px;
+        font-size: 13px;
+        text-transform: uppercase;
+    }
+    .list-container {
+        flex-grow: 1;
+        overflow-y: scroll;
+        padding-right: 5px; 
+    }
+    .meal-item {
+        margin-bottom: 8px;
+        padding: 10px 12px;
+        min-height: 45px; 
+        width: 100%; 
+        margin-right: 0;
+        margin-left: 0;
+        box-sizing: border-box;
+    }
+   .ingredients-container, .placeholder {
+        height: 387px; /* 667px - 280px */
+        flex: none;
+        padding: 15px;
+        background-color: rgba(240, 240, 240, 0.95);
+        border-radius: 25px 25px 0 0;
+        box-shadow: 0 -5px 15px rgba(0,0,0,0.05);
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .myInput {
+        height: 40px;
+        font-size: 16px;
+        padding: 0 12px;
+        margin: 0;
+        border-radius: 8px;
+        width: 100%; 
+        box-sizing: border-box;
+    }
+    textarea {
+        flex-grow: 1; 
+        min-height: 80px;
+        font-size: 16px;
+        line-height: 1.4;
+        padding: 10px;
+        resize: none; 
+        border-radius: 8px;
+        width: 100%; 
+        box-sizing: border-box;
+    }
+   .placeholder {
+        justify-content: center;
+        align-items: center;
+        font-size: 1rem;
+        line-height: 1.5;
+        color: #666;
+    }
+    .whole-plan, .ingredients-container {
+        padding-right: 10px; 
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 430px) {  
+    .App {
+        width: 100%;
+        max-width: 100vw;
+        overflow-x: hidden; 
+        display: flex;
+        flex-direction: column;
+        padding: 0; 
+    }
+    .whole-plan {
+        width: 100%;
+        padding-left: 20px; 
+        padding-right: 20px; 
+        box-sizing: border-box; 
+    }
+    .meal-item {
+        width: 100%;      
+        box-sizing: border-box; 
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .ingredients-container, .placeholder {
+        width: 100%;
+        padding-left: 20px;  
+        padding-right: 20px; 
+        box-sizing: border-box;    
+    }
+    .myInput, textarea {
+        width: 100%;        
+        max-width: 100%;     
+        box-sizing: border-box; 
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
+
