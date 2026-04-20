@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Your-Weekly-Planner/static/css/main.406e8490.css",
+    "main.js": "/Your-Weekly-Planner/static/js/main.0d5b8fcf.js",
+    "static/js/453.c2068224.chunk.js": "/Your-Weekly-Planner/static/js/453.c2068224.chunk.js",
+    "static/media/food.jpg": "/Your-Weekly-Planner/static/media/food.fc78c5f635e45140db4c.jpg",
+    "index.html": "/Your-Weekly-Planner/index.html",
+    "main.406e8490.css.map": "/Your-Weekly-Planner/static/css/main.406e8490.css.map",
+    "main.0d5b8fcf.js.map": "/Your-Weekly-Planner/static/js/main.0d5b8fcf.js.map",
+    "453.c2068224.chunk.js.map": "/Your-Weekly-Planner/static/js/453.c2068224.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.406e8490.css",
+    "static/js/main.0d5b8fcf.js"
+  ]
+}
